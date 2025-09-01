@@ -42,7 +42,7 @@ jobs:
         run: npm ci
 
       - name: Build with Slidev
-        run: npm run build
+        run: npm run build -- --base /genai-2025-lt/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

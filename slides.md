@@ -33,7 +33,15 @@ hide_toc: true
 
 # Agenda
 
-<Toc />
+<br/><br/>
+
+1. Intro Dataroots & me
+2. Where it started
+3. Where it went
+4. Where we are
+5. Use cases
+6. Where are we going?
+7. Closing thoughts
 
 ---
 layout: image
@@ -253,7 +261,7 @@ flowchart LR
 
 
 <video autoplay loop muted class="rounded-lg shadow-lg h-2/3" playbackRate="2">
-  <source src="https://drive.google.com/file/d/1XqmK9oOCGWPkE723v4BTWMAiiAssCV-4/view?usp=sharing" type="video/mp4">
+  <source src="/aai-claims.mov" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
