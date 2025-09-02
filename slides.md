@@ -205,10 +205,10 @@ hide_in_toc: true
 <br/>
 
 <Conversation :messages="[
-  { sender: 'left', text: 'Hi! I can help you configure your vehicle.', avatar: '/assistant.svg' },
-  { sender: 'right', text: 'Great! I want a family friendly and eco-friendly car.', avatar: '/user.svg' },
-  { sender: 'left', text: 'I can help with that! Let me check our available options...', avatar: '/assistant.svg' },
-  { sender: 'right', text: 'Thanks! Do you it on a different brand?', avatar: '/user.svg' }
+  { sender: 'left', text: 'Hi! I can help you configure your vehicle.', avatar: 'https://raw.githubusercontent.com/datarootsio/genai-2025-lt/main/public/assistant.svg' },
+  { sender: 'right', text: 'Great! I want a family friendly and eco-friendly car.', avatar: 'https://raw.githubusercontent.com/datarootsio/genai-2025-lt/main/public/user.svg' },
+  { sender: 'left', text: 'I can help with that! Let me check our available options...', avatar: 'https://raw.githubusercontent.com/datarootsio/genai-2025-lt/main/public/assistant.svg' },
+  { sender: 'right', text: 'Thanks! Do you it on a different brand?', avatar: 'https://raw.githubusercontent.com/datarootsio/genai-2025-lt/main/public/user.svg' }
 ]" />
 
 
